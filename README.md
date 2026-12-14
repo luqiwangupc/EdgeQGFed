@@ -1,1 +1,1 @@
-EdgeQGFed: Communication-Constrained Federated Learning with Quality-Aware Graph Aggregation
+EdgeQGFed: Resource-Constrained Cloud-Edge-Device Federated Learning with Quality-Aware Graph Aggregation
